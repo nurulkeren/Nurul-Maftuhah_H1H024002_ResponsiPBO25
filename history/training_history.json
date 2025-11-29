@@ -1,0 +1,29 @@
+[
+    {
+        "trainingType": "Attack",
+        "intensity": 10,
+        "levelBefore": 5,
+        "levelAfter": 7,
+        "hpBefore": 40,
+        "hpAfter": 42,
+        "time": "2025-11-28 19:03:32"
+    },
+    {
+        "trainingType": "Defense",
+        "intensity": 10,
+        "levelBefore": 5,
+        "levelAfter": 6,
+        "hpBefore": 40,
+        "hpAfter": 41,
+        "time": "2025-11-28 19:04:03"
+    },
+    {
+        "trainingType": "Speed",
+        "intensity": 10,
+        "levelBefore": 5,
+        "levelAfter": 7,
+        "hpBefore": 40,
+        "hpAfter": 42,
+        "time": "2025-11-28 19:04:28"
+    }
+]
